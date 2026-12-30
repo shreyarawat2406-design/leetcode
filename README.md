@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shreyarawat2406-design/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shreyarawat2406-design/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shreyarawat2406-design/leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3701-compute-alternating-sum](https://github.com/shreyarawat2406-design/leetcode/tree/master/3701-compute-alternating-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/shreyarawat2406-design/leetcode/tree/master/1929-concatenation-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shreyarawat2406-design/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreyarawat2406-design/leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3701-compute-alternating-sum](https://github.com/shreyarawat2406-design/leetcode/tree/master/3701-compute-alternating-sum) |
 ## Union-Find
 |  |
 | ------- |
