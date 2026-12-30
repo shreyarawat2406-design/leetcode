@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shreyarawat2406-design/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shreyarawat2406-design/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/shreyarawat2406-design/leetcode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3467-transform-array-by-parity](https://github.com/shreyarawat2406-design/leetcode/tree/master/3467-transform-array-by-parity) |
 | [3701-compute-alternating-sum](https://github.com/shreyarawat2406-design/leetcode/tree/master/3701-compute-alternating-sum) |
 ## Hash Table
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/shreyarawat2406-design/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/shreyarawat2406-design/leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/shreyarawat2406-design/leetcode/tree/master/0268-missing-number) |
+| [3467-transform-array-by-parity](https://github.com/shreyarawat2406-design/leetcode/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/shreyarawat2406-design/leetcode/tree/master/3536-maximum-product-of-two-digits) |
 ## Number Theory
 |  |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/shreyarawat2406-design/leetcode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/shreyarawat2406-design/leetcode/tree/master/1512-number-of-good-pairs) |
+| [3467-transform-array-by-parity](https://github.com/shreyarawat2406-design/leetcode/tree/master/3467-transform-array-by-parity) |
 ## Dynamic Programming
 |  |
 | ------- |
