@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/shreyarawat2406-design/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/shreyarawat2406-design/leetcode/tree/master/0088-merge-sorted-array) |
 | [0283-move-zeroes](https://github.com/shreyarawat2406-design/leetcode/tree/master/0283-move-zeroes) |
+| [0876-middle-of-the-linked-list](https://github.com/shreyarawat2406-design/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shreyarawat2406-design/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
 |  |
@@ -200,4 +201,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/shreyarawat2406-design/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/shreyarawat2406-design/leetcode/tree/master/3541-find-most-frequent-vowel-and-consonant) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/shreyarawat2406-design/leetcode/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
